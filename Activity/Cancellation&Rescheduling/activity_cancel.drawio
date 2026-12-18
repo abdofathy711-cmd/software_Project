@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="oM4srS2ue0BoCUhsgMsH">
+    <mxGraphModel dx="860" dy="487" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-2" edge="1" parent="1" source="NLnf2eCBKR5i_dUPYMCA-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NLnf2eCBKR5i_dUPYMCA-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;perimeter=ellipsePerimeter;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="410" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-4" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-62">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425.0000000000002" y="159.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Patient logs in" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-64" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-62" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Select existing Booking" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-66" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-63" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-65" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-81" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-83" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-82" value="Yes">
+          <mxGeometry relative="1" x="-0.5957" as="geometry">
+            <mxPoint x="559.9999999999998" y="280.4698795180723" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-63" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Patient want to cancel?" vertex="1">
+          <mxGeometry height="80" width="80" x="385" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-68" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-65" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-67" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-71" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-65" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-69" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-65" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Is there less than an hour until the appointment time?" vertex="1">
+          <mxGeometry height="120" width="120" x="220" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-70" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-67" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="A fees will be imposed" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-69" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="160" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-72" parent="1" style="ellipse;html=1;shape=endState;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="410" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-75" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-69" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#f8cecc;strokeColor=#b85450;curved=0;" target="6K9A7Xh-Rzyl-TxxzjXD-76" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="440" as="sourcePoint" />
+            <mxPoint x="410" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-76" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Refund an online payment (fully or partially) according to the cancellation outcome" vertex="1">
+          <mxGeometry height="80" width="130" x="135" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-77" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-76" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#f8cecc;strokeColor=#b85450;curved=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6K9A7Xh-Rzyl-TxxzjXD-72" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="550" as="sourcePoint" />
+            <mxPoint x="280" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-88" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-82" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-87" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-90" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-82" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-89" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-82" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Is there less than an hour until the appointment time?" vertex="1">
+          <mxGeometry height="120" width="120" x="685" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-84" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-63" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-83" value="No">
+          <mxGeometry relative="1" x="-0.5957" as="geometry">
+            <mxPoint x="465" y="280" as="sourcePoint" />
+            <mxPoint x="640" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-86" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-83" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-72" value="No">
+          <mxGeometry relative="1" x="0.0038" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="325" />
+            </Array>
+            <mxPoint x="425" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-83" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Wants to reschedule?" vertex="1">
+          <mxGeometry height="90" width="110" x="520" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-91" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-87" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-72">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="440" />
+              <mxPoint x="560" y="680" />
+              <mxPoint x="435.6" y="680" />
+            </Array>
+            <mxPoint x="465" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-87" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Reschedule the appointment" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-92" edge="1" parent="1" source="6K9A7Xh-Rzyl-TxxzjXD-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;fillColor=#f8cecc;strokeColor=#b85450;" target="6K9A7Xh-Rzyl-TxxzjXD-72">
+          <mxGeometry relative="1" x="-0.2076" as="geometry">
+            <mxPoint x="445.0000000000002" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6K9A7Xh-Rzyl-TxxzjXD-89" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Cannot reschedule the appointment" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
